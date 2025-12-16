@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.png">
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo"><img src="images/logo.png" alt=""></a>
+                <ul class="navLinks">
+                    <li>
+                        <a href="index.html">Explore</a>
+                        <i class="fa-solid fa-angle-down"></i>
+                    </li>
+                    <li>
+                        <a href="courses.html" class="active">Courses</a>
+                        <i class="fa-solid fa-angle-down"></i>
+                    </li>
+                    <li>
+                        <a href="#">Contact</a>
+                        <i class="fa-solid fa-angle-down"></i>
+                    </li>
+                    <li>
+                        <a href="about.html">About Us</a>
+                        <i class="fa-solid fa-angle-down"></i>
+                    </li>
+                </ul>
+            </nav>
+            <ul class="rightSide">
+                <li class="notifications"><i class="fa-regular fa-bell"></i></li>
+                <li class="profile">R</li>
+            </ul>
+            <button class="menuBtn" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="coursesPage">
+        <section class="coursesHero" style="background: url('images/courses/coursesHero.jpg') center no-repeat ;"></section>
+        <div class="container">
+            <section class="sectionHead">
+                <div class="headContent">
+                    <p class="headText">
+                        Learn from top experts and take your skills to the next level with our featured courses
+                        across
+                        design, marketing, cybersecurity, web development, and more!
+                    </p>
+
+                    <a href="#" class="headBtn">
+                        Search Courses
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+                </div>
+
+                <div class="blueCircle">
+                    <img src="images/courses/blueCircle.gif" alt="Decoration" />
+                </div>
+            </section>
+
+            <section class="categoriesSec">
+                <p class="categoriesTitle">All categories</p>
+
+                <div class="categoriesOptions">
+                    <label class="categoriesItem">
+                        <input type="checkbox" name="category" value="design" />
+                        <span>Design</span>
+                    </label>
+
+                    <label class="categoriesItem">
+                        <input type="checkbox" name="category" value="marketing" />
+                        <span>marketing</span>
+                    </label>
+
+                    <label class="categoriesItem">
+                        <input type="checkbox" name="category" value="web" />
+                        <span>Web Development</span>
+                    </label>
+
+                    <label class="categoriesItem">
+                        <input type="checkbox" name="category" value="cyber" />
+                        <span>Cyber Security</span>
+                    </label>
+
+                    <label class="categoriesItem">
+                        <input type="checkbox" name="category" value="content" />
+                        <span>Content writing</span>
+                    </label>
+                </div>
+            </section>
+
+            <section class="courseSection"  data-category="design">
+                <h2 class="courseTitle">Design Courses</h2>
+                <div class="coursesContainer">                
+                    <div class="course"  data-link="course.html">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/ui_ux.jpg">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ahmedKhalil.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>UI_UX Fundamentals</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png">12 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png">10 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$55</p>
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/motionGraphic.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ayaEyad.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Motion Graphic</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 30 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 25 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$29</p>
+                            </div>
+                        </div>
+                    </div>
+             
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/graphicDesign.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/mohamedKhalid.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Graphic Design</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 25 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 25 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$100</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/videoMontage.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/saraAli.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>videoMontage</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 12 lessons</span>
+                                <span><img src="images/courses/contentWriting/laptop.png"> 50 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                </div>
+                                <p class="price">$20</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="courseSection"  data-category="marketing">
+                <h2 class="courseTitle">marketing</h2>
+                <div class="coursesContainer">                
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/digitalMarketing.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ahmedKhalil.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Digital Marketing</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 10 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 35 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                </div>
+                                <p class="price">$70</p>
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/socialMediaMarketing.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ayaEyad.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Social Media Marketing</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 30 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 15 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$45</p>
+                            </div>
+                        </div>
+                    </div>
+             
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/contentMarketing.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/mohamedKhalid.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Content Marketing</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 12 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 25 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$45</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/google.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/saraAli.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Google Ads & Analytics</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 18 lessons</span>
+                                <span><img src="images/courses/contentWriting/laptop.png"> 70 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                </div>
+                                <p class="price">$35</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="courseSection"  data-category="web">
+                <h2 class="courseTitle">Web Development</h2>
+                <div class="coursesContainer">                
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/reactJs.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ahmedKhalil.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>React.js Essentials</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png">12 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png">10 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$90</p>
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/fullStackDevelopment.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ayaEyad.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Full-Stack Development</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 120 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 26 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$300</p>
+                            </div>
+                        </div>
+                    </div>
+             
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/databaseManagment.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/mohamedKhalid.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Database Managment</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 18 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 36 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$87</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/frontEndDevelopment.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/saraAli.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>front-End Development</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 33 lessons</span>
+                                <span><img src="images/courses/contentWriting/laptop.png"> 78 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                </div>
+                                <p class="price">$70</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="courseSection"  data-category="cyber">
+                <h2 class="courseTitle">Cyber Security</h2>
+                <div class="coursesContainer">                
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/ethicalHacking.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ahmedKhalil.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Ethical Hacking</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png">12 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png">10 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$55</p>
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/networkSecurity.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ayaEyad.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Network Security</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 30 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 25 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$29</p>
+                            </div>
+                        </div>
+                    </div>
+             
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/cyberSecurityForWeb.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/mohamedKhalid.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Cyber Security for Web</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 25 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 25 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$100</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/cyberSecurityBasic.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/saraAli.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Cyber Security Basic</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 12 lessons</span>
+                                <span><img src="images/courses/contentWriting/laptop.png"> 50 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                </div>
+                                <p class="price">$20</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="courseSection"  data-category="content">
+                <h2 class="courseTitle">Content Writing</h2>
+                <div class="coursesContainer">                
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/contentWriting.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ahmedKhalil.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Content Writing Basic</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png">12 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png">10 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$55</p>
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/seoWriting.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/ayaEyad.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>SEO Writing</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 30 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 25 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$29</p>
+                            </div>
+                        </div>
+                    </div>
+             
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/blogging.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/mohamedKhalid.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Blog & Article Writing</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 25 lessons</span>
+                                <span><img src="images/courses/contentWriting/stdNo.png"> 25 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-regular fa-star emptyStar"></i>
+                                </div>
+                                <p class="price">$100</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course">
+                        <div class="courseImg">
+                            <img src="images/courses/contentWriting/copywriting.png">
+                        </div>
+                        <div class="trainerImg">
+                            <img src="images/team/saraAli.jpg">
+                        </div>
+                        <div class="courseInfo">
+                            <h3>Copywriting Marketing</h3>
+                            <div class="courseMeta">
+                                <span><img src="images/courses/contentWriting/laptop.png"> 12 lessons</span>
+                                <span><img src="images/courses/contentWriting/laptop.png"> 50 students</span>
+                            </div>
+                            <div class="courseBottom">
+                                <div class="stars">
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                    <i class="fa-solid fa-star fullStar"></i>
+                                </div>
+                                <p class="price">$20</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="registerDiv">
+            <h2>Ready to start your learning journey?</h2>
+            <button class="footerBtn">Register Now</button>
+        </div>
+        <ul class="socialMediaLinks">
+            <li class="facebookIcon">
+                <a href="https://www.facebook.com/share/17QEAZE1pN/?mibextid=wwXIfr" target="_blank">
+                    <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                </a>
+            </li>
+            <li class="telegramIcon">
+                <a href="https://t.me/code_center1" target="_blank">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+            </li>
+            <li class="linkedInIcon">
+                <a href="#">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+            </li>
+            <li class="instagramIcon">
+                <a href="https://www.instagram.com/code_.center?igsh=OWF3bDY1b3loNG5q" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </li>
+        </ul>
+        <p>Privacy Policy | Terms & Conditions</p>
+        <p>© 2025 Shifra Training Center - All Rights Reserved</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
